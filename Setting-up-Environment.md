@@ -8,4 +8,9 @@
 
 ```mongod --dbpath c:\node\nodetest1\data\```
 
-## 3. 
+## 3. Install Yeoman and generator-express
+
+```npm install -g yo```
+
+```npm install -g generator-express```
+
